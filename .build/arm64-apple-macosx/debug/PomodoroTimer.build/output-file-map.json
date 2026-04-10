@@ -1,0 +1,54 @@
+{
+  "": {
+    "swift-dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/master.swiftdeps"
+  },
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/AppDelegate.swift": {
+    "dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/AppDelegate.d",
+    "object": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/AppDelegate.dia"
+  },
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/ContentView.swift": {
+    "dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/ContentView.d",
+    "object": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/ContentView.swift.o",
+    "swiftmodule": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/ContentView.dia"
+  },
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/FullScreenWindow.swift": {
+    "dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/FullScreenWindow.d",
+    "object": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/FullScreenWindow.swift.o",
+    "swiftmodule": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/FullScreenWindow~partial.swiftmodule",
+    "swift-dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/FullScreenWindow.swiftdeps",
+    "diagnostics": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/FullScreenWindow.dia"
+  },
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/IconLibrary.swift": {
+    "dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/IconLibrary.d",
+    "object": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/IconLibrary.swift.o",
+    "swiftmodule": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/IconLibrary~partial.swiftmodule",
+    "swift-dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/IconLibrary.swiftdeps",
+    "diagnostics": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/IconLibrary.dia"
+  },
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/RecentsStore.swift": {
+    "dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/RecentsStore.d",
+    "object": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/RecentsStore.swift.o",
+    "swiftmodule": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/RecentsStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/RecentsStore.swiftdeps",
+    "diagnostics": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/RecentsStore.dia"
+  },
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/TimerModel.swift": {
+    "dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/TimerModel.d",
+    "object": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/TimerModel.swift.o",
+    "swiftmodule": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/TimerModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/TimerModel.swiftdeps",
+    "diagnostics": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/TimerModel.dia"
+  },
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/main.swift": {
+    "dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/main.d",
+    "object": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/main.swift.o",
+    "swiftmodule": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/main.swiftdeps",
+    "diagnostics": "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/debug/PomodoroTimer.build/main.dia"
+  }
+}

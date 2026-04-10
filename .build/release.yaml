@@ -1,0 +1,66 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "PomodoroTimer-arm64-apple-macosx26.0-release.exe": ["<PomodoroTimer-arm64-apple-macosx26.0-release.exe>"]
+  "PomodoroTimer-arm64-apple-macosx26.0-release.module": ["<PomodoroTimer-arm64-apple-macosx26.0-release.module>"]
+  "main": ["<PomodoroTimer-arm64-apple-macosx26.0-release.exe>","<PomodoroTimer-arm64-apple-macosx26.0-release.module>"]
+  "test": ["<PomodoroTimer-arm64-apple-macosx26.0-release.exe>","<PomodoroTimer-arm64-apple-macosx26.0-release.module>"]
+default: "main"
+nodes:
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/AppDelegate.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/ContentView.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/FullScreenWindow.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/IconLibrary.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/RecentsStore.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/TimerModel.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/main.swift"]
+    outputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/sources"]
+    description: "Write auxiliary file /Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/sources"
+
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/AppDelegate.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/ContentView.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/FullScreenWindow.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/IconLibrary.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/RecentsStore.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/TimerModel.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/main.swift.o"]
+    outputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.product/Objects.LinkFileList"
+
+  "/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<PomodoroTimer-arm64-apple-macosx26.0-release.exe>":
+    tool: phony
+    inputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer"]
+    outputs: ["<PomodoroTimer-arm64-apple-macosx26.0-release.exe>"]
+
+  "<PomodoroTimer-arm64-apple-macosx26.0-release.module>":
+    tool: phony
+    inputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/AppDelegate.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/ContentView.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/FullScreenWindow.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/IconLibrary.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/RecentsStore.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/TimerModel.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/main.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/Modules/PomodoroTimer.swiftmodule"]
+    outputs: ["<PomodoroTimer-arm64-apple-macosx26.0-release.module>"]
+
+  "C.PomodoroTimer-arm64-apple-macosx26.0-release.exe":
+    tool: shell
+    inputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/AppDelegate.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/ContentView.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/FullScreenWindow.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/IconLibrary.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/RecentsStore.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/TimerModel.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/main.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.product/Objects.LinkFileList"]
+    outputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer"]
+    description: "Linking ./.build/arm64-apple-macosx/release/PomodoroTimer"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release","-o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer","-module-name","PomodoroTimer","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-dead_strip","-Xlinker","-alias","-Xlinker","_PomodoroTimer_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx13.0","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g"]
+
+  "C.PomodoroTimer-arm64-apple-macosx26.0-release.module":
+    tool: shell
+    inputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/AppDelegate.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/ContentView.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/FullScreenWindow.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/IconLibrary.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/RecentsStore.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/TimerModel.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/main.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/sources"]
+    outputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/AppDelegate.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/ContentView.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/FullScreenWindow.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/IconLibrary.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/RecentsStore.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/TimerModel.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/main.swift.o","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/Modules/PomodoroTimer.swiftmodule"]
+    description: "Compiling Swift Module 'PomodoroTimer' (7 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","PomodoroTimer","-emit-dependencies","-emit-module","-emit-module-path","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/Modules/PomodoroTimer.swiftmodule","-output-file-map","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/output-file-map.json","-whole-module-optimization","-num-threads","10","-c","@/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/PomodoroTimer.build/sources","-I","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/Modules","-target","arm64-apple-macosx13.0","-whole-module-optimization","-num-threads","10","-serialize-diagnostics","-O","-j10","-DSWIFT_PACKAGE","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/nathanielphillips/_code/app_pomodoro_timer/.build/arm64-apple-macosx/release/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","PomodoroTimer_main","-swift-version","5","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","app_pomodoro_timer"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/nathanielphillips/_code/app_pomodoro_timer/Sources/PomodoroTimer/","/Users/nathanielphillips/_code/app_pomodoro_timer/Package.swift","/Users/nathanielphillips/_code/app_pomodoro_timer/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+
